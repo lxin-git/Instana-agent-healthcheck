@@ -1,0 +1,547 @@
+﻿fqdn,sensorsVersion,agentVersion,origin,updateMode,mode,loglevel,javaRuntime,isReporting,openIssueCount,status,snapshotId
+ISVCLS2WT01.ad.infosys.com,2026.08.17.0625,1.2.34,N/A,Auto,APM,INFO,"Azul Systems, Inc. 1.8.0_412",Yes,16,"reporting, 16 monitoring issues",FViQeCVlA44ta3Ske2bvD7qHhHA
+ISVPGEDBT02.ad.infosys.com,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 1.8.0_362",Yes,3,"reporting, 3 monitoring issues",d_ooLI334ZxrNIyByAEZDLr9gYE
+isboc1wt02.isboc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",sF2N1-vHouy2eW_hb2MNPmLvLVE
+ismvk8ft002.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",4MUZJcziGC8ShwT7OVUNCUNiRpc
+ISVBK8CL3P05.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",jpVtpmvFay40j29y7OXSLps2qnU
+ISVAK8CL2T06.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",OC9SPXPZPLzoj8ZwhjymW0k9fso
+isvbk8cl3t17.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,13,"reporting, 13 monitoring issues",7jiuh5Ns6bsrdsmumTFt5w9V_Ns
+ISVAK8CL1P12.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,8,"reporting, 8 monitoring issues",HvknNllT8pP_Ie63ycM2PkLU96o
+ISVCLS2WP01.ad.infosys.com,2026.08.17.0625,1.2.53,N/A,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,8,"reporting, 8 monitoring issues",eaDfHwcK_OU31NUGvP9YA06a4Vc
+aks-infyaksift-21215922-vmss000004.1r15yfyilvtedho3nco1gbvvkb.rx.internal.cloudapp.net,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,33,"reporting, 33 monitoring issues",49KJXxvlBrDl5R-W8Ktcwdgc-b4
+ISVAK8CL1P22.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",jKEgQeu2YSM0UzLD7xOooM9DrdA
+ISVBK8CL2P03.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",Qiy3zj0LsaGhrQDwFKbpWMX2bgo
+isvaoc2t03.isaoc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,1NqpVY45VCPPQmWTOzeS0hTYM9U
+isovehostdp008.isoveclsb11prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,4,"reporting, 4 monitoring issues",BbisvpNKXxyRZq7Bjivo4mwR7H8
+ISVBK8CL3T10.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",I-HI6dkl_xnPSkVcAZvcIX2oHgA
+aks-infyaksift-21215922-vmss000006.1r15yfyilvtedho3nco1gbvvkb.rx.internal.cloudapp.net,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,17,"reporting, 17 monitoring issues",qsgLT4r9IzSLhc8miEPGuRcHviU
+ISVBK8CL1T18.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",iL410DYxqCRb_swO5qVpqfPQUTY
+isvboc1t02.isboc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,iVpprv9C194obTlOxVcHpUxMtlc
+isaoc2wt02.isaoc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,16,"reporting, 16 monitoring issues",fdfGK_t2GVyR8Zz_DpP5BWX8JXI
+ISVAK8CL3T14.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,14,"reporting, 14 monitoring issues",ScmT5j0GxEcMre8KjJbXto3I8hU
+ISVBK8CL1T16.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",JtmCh0DbE_8xiwQYo8q7epEaDag
+ISVEMUDHRAP01,2026.08.17.0625,1.2.36,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.25,Yes,2,"reporting, 2 monitoring issues",QcY5oJW1r7aCPzTZnurBMDTmLXc
+ISVROCSBASP01.7,2026.08.17.0625,1.2.28,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 1.8.0_382",Yes,2,"reporting, 2 monitoring issues",xXzeIS56-wG_DAOTpxCYi4aIjJQ
+ISVBK8CL1T08.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,9,"reporting, 9 monitoring issues",0rGk4qBQFwd3bsYIQdWt_NlyVU8
+aks-angularprod-71851792-vmss000003,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,23,"reporting, 23 monitoring issues",p4rRfFv6L-LSwtt0XtZTBOH3SY0
+isaoc2wp06,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,LpxY4DM3lDJi0kBfAbtDlvFmMQw
+aks-angularprod-00282667-vmss00000O,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.29",Yes,26,"reporting, 26 monitoring issues",oQjr5BRpLa6pxh2N-dKx2x5MSYA
+isovehostdt002.isoveclsb11tst.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,3gTSC7FGRSyLbeK84Vfs0APSM74
+ISVAK8CL1P10.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",EkGahWgOnBOBv2c76LGbNFAzLGg
+AZCINICELSP16.infosys-cloud.com,2026.08.17.0625,1.2.39,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.26,Yes,6,"reporting, 6 monitoring issues",2gMIakhXAv8aX7vBTiobj76W99g
+ISVMYISWP01.ad.infosys.com,2026.08.17.0625,1.2.53,N/A,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,5,"reporting, 5 monitoring issues",fKSxg1RV0EJ-xbkaxgAuP8_uxyw
+isaoc2wp03.isaoc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,sXKlJ1y3Lx3EU1lQEQb-nlgNElI
+isvrkidpp03.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",KuEYyGeyIAVHP6BcKqCqrdwgZu0
+ISVAK8CL2T05.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",q6xNU-UY5lEuPE4XJuBy0kDKFbI
+ISVBK8CL2P16.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,10,"reporting, 10 monitoring issues",ZTqhGSz0iSfOl7H-W1LM_FJt9AM
+ISVBK8CL2T06,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",erB53ETxDnVEjwc_XsRXixNa5os
+ISVAK8CL1P07.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,9,"reporting, 9 monitoring issues",nSuUfD36D_1cl30Q1ClfKaGMVUY
+ISVBK8CL1P07.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",IQpcVTGQH72pCYvGcUEq_6Gn_yU
+ISVBK8CL2P06.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",VWTj2QOBkEsXb_mmRv2QIkkpVb0
+aks-angularprod-00282667-vmss00001K,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.29",Yes,20,"reporting, 20 monitoring issues",FmoykauJ7fn-_UxcHoxCgcM23a0
+aks-angularprod-00282667-vmss000017,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.29",Yes,24,"reporting, 24 monitoring issues",xdnuK1bBcboHW-f6-0xe_Q9tihk
+aks-infyservice-42809677-vmss000009,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,30,"reporting, 30 monitoring issues",Y3gVTu_hMrr1HqPOkkEmg1OwcD8
+ISVAK8CL3P16.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,9,"reporting, 9 monitoring issues",OXeKxRhLmccSqaSzkFuOBuDkfNc
+isaoc1wp07.isaoc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,1,"reporting, 1 monitoring issue",f0qYF9VFfTJaPQfMkA1NzbG-qc0
+ISAZCIPELSP01.infosys-cloud.com,2026.08.17.0625,1.2.36,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.25,Yes,6,"reporting, 6 monitoring issues",HYqVRns_Y8seDGRCLGmuX1_IlJE
+ISVBK8CL3T11.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",BOh57-44vTQcucFuKdDwZ_LsBgY
+ISVPGEDBT03.ad.infosys.com,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 1.8.0_362",Yes,3,"reporting, 3 monitoring issues",9XYs_12uaU8Y3OydKBB3CFBnc7A
+aks-angularprod-00282667-vmss000014,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.29",Yes,24,"reporting, 24 monitoring issues",LdfNKqSn6Ue5x0pD1Xg2yzT0r6Y
+ISVNGK8P105.7,2026.08.17.0625,1.2.34,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.24",Yes,5,"reporting, 5 monitoring issues",2L1tcjRvUOmMJwfALbxGhsKW7Ig
+isvbldangp03,2026.08.17.0625,1.2.34,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.24,Yes,3,"reporting, 3 monitoring issues",_Om3AiLlv5_OCSGkFfsnT-kWKfI
+ISVAK8CL3T05.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,11,"reporting, 11 monitoring issues",0NV6fyqPkcymNR9PFrA76LvfKuA
+aks-infyservice1-40202327-vmss000009,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,15,"reporting, 15 monitoring issues",XqxUAgIOba3UK0nzQ-HkvVVodEA
+isboc2wt02.isboc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,13,"reporting, 13 monitoring issues",3jCjg2yacU3Y_6YTXMRhGb3AEe0
+ISVAK8CL1P06.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,13,"reporting, 13 monitoring issues",_SSLtcCBdGRUnPjrK2QMhpyG6WE
+aks-angularprod-00282667-vmss00001A,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.29",Yes,32,"reporting, 32 monitoring issues",nKuYMYQDEB4abLy_yz_zeiApiXI
+isvrkidpt01,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",qZp-yHk1ruV02t0EjHRrxZ8GTsA
+ISVBK8CL3P04.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",AAzQyteVE2n5aeDd0imzVf4Nd-U
+isvrkidpp07,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",4-bRO-2O1H-6NOPE1a3IDgxRrko
+ismvk8ft005.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",XO_wnqkdSkdQ3Ui53yYFhxTz1s0
+ISVBK8CL1P11.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",xDy3ddjtKoWf9JuMzQh8y1jIRHU
+ISVAK8CL1T11.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,9,"reporting, 9 monitoring issues",JKIfuNizj9zgf9Qy5H77QZLcgDM
+ISVAK8CL3P14.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,23,"reporting, 23 monitoring issues",4rK24EU_BJYd4Kkw9SKpQdHBVfM
+aks-angularprod-71851792-vmss000004,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,19,"reporting, 19 monitoring issues",e9wzvRq6IJbBokUk9WzfKA3ofk8
+ISVMYISWP02.ad.infosys.com,2026.08.17.0625,1.2.53,N/A,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,5,"reporting, 5 monitoring issues",Lesuhv2Vp2WuyAccGJkQNw50Hkw
+ISVAK8CL1P15.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",ljOfZRRWkHzTCIZl0qZXmWd1jPs
+isboc1wp01.isboc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",alPQIRf1EGPiaQUNZSbotOaQAXA
+isvbk8cl1p25.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",FnyI5YaRPNr34-65CQUHehWLwOw
+ISVBK8CL1T17.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",AmahuHTnn117jlhR8hY9lA-9q8s
+aks-infyservice-42809677-vmss00000A,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,25,"reporting, 25 monitoring issues",31tcpBUYeU6srCjqz_nMFrxHkKQ
+ISVAK8CL3T09.6,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,4,"reporting, 4 monitoring issues",zNlJ6vePnoiz1snn8aioL_4TiA8
+ISVBK8CL1P09.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",4q5Tc_XfIVDbT-VCOkGqkpuE-IY
+isvrkidpp04.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",pnhaXEv1PsBu21simUScvQnrccI
+ISVAK8CL3P10.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,19,"reporting, 19 monitoring issues",Fs_Kah4S1u0zdTf6wyq-7Gagu1s
+ISVBK8CL1P15.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,11,"reporting, 11 monitoring issues",XZAJ0gLg9G2EOoieQhFgz2j1vxs
+ISVBK8CL1P10.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",KdXWUnD0---7JcU1dOo0ikM02_4
+ISVBK8CL1P19.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",OVtBXx5rbViE_gH58-GeowdEuxw
+ISVAK8CL1T03.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",mmk7_kRNxMPpm_36oDFlzSOMJrE
+isvrkidpt05,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",O1FbEfNZGrE-DwND-u5DU4XvXOk
+ISVNGK8T109.4,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,5,"reporting, 5 monitoring issues",S51Phh-6-N5z7ZF13VzFEzUe8ug
+AZCINICELSP09.infosys-cloud.com,2026.08.17.0625,1.2.40,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.27,Yes,5,"reporting, 5 monitoring issues",HPjlG-Is72XHftz8naxx9aHjdCs
+ISVMONGDBP6.ad.infosys.com,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 1.8.0_362",Yes,10,"reporting, 10 monitoring issues",kT7gYirkM9VCR_5hOkNY4xILifk
+isvjfrogp01,2026.08.17.0625,1.2.50,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.29,Yes,3,"reporting, 3 monitoring issues",ij_xTXXRxQDepp31gi2GR3OFPHI
+isboc2wp01.isboc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,uRHDftn-KrW8HwXrcNGggr0t9cQ
+ISVNGK8P107.7,2026.08.17.0625,1.2.34,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.24",Yes,4,"reporting, 4 monitoring issues",qqRtv_WJdC8_iJrdfcnpuhHkwFA
+ISVNGK8P108.7,2026.08.17.0625,1.2.34,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.24",Yes,3,"reporting, 3 monitoring issues",8NR1ZFXBT9GVqiIIc0_0RYRz-VQ
+isvboc1p07.isboc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,rsL82DR4eMFVdppFeKOnvVgVC58
+ISVBK8CL3P10.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,13,"reporting, 13 monitoring issues",EqVIyLpjQs5sgugv5RrUxDA6FrE
+ISAZCIPELSP09.infosys-cloud.com,2026.08.17.0625,1.2.40,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.27,Yes,5,"reporting, 5 monitoring issues",X7NKWYfURbFYMEggcZ0pGOkH2Bg
+isaoc1wp01.isaoc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,1,"reporting, 1 monitoring issue",4EA47tgdWRD1bUtjYTr3OyMQZOA
+ISVMONGDBT6.ad.infosys.com,2026.08.13.1253,1.2.25,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 1.8.0_362",Yes,10,"reporting, 10 monitoring issues",LVkQTrPv6miv_Azs0oaO28npE9s
+ISVAK8CL1P19.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",KOqXLS_4CNpVVEVU6r7nkccypc0
+ISVBK8CL2T07.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",9NZCchNyIMgmUK0auvDZ3kvHXN8
+ISVAK8CL2T09.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",YchhtmYpBdWpnC2BBM9dG-8SP94
+ISVBK8CL1P01.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",33hdXcwQLdogfT25geuA7X2HtGo
+ISVOSSELSCHP03,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,2,"reporting, 2 monitoring issues",rm2wXgKW04S240TWhFgXUM8qUKo
+isvbk8cl3t16.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,10,"reporting, 10 monitoring issues",51l2TEcCRdRaoPAqNK0gGyPWbWE
+ISVNGK8T107,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,4,"reporting, 4 monitoring issues",BXDWrQcqRnU78jOo7T9vu87Rnlg
+ISVAK8CL1P08.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,10,"reporting, 10 monitoring issues",PSrEi6y5mEdt58cDhh-9rFm4s4A
+ISVAK8CL1T06.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",Wb1YGaOt47RTDv27BU0Ek_FFWvY
+isboc1wt04.isboc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,31,"reporting, 31 monitoring issues",PyOf5mlohbPZiV2jOnZEs75wtts
+ISVBK8CL3P03.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",IlP3cq3nNTVM15vy1-gHC26KB8Y
+ISVAK8CL1T07.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",gBfjn-30hLTKCmfWrBwGF_Y0fbw
+ISVAK8CL2T16.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",2LfLaN69dcurB87xEQP8528pPM8
+isaoc1wt03.isaoc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,11,"reporting, 11 monitoring issues",Dm2xr8GMSwQ0dAt4f5HAlcjpJr4
+ISVBK8CL3T02.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",eE8lsbT4KOaB4oHCjFCNSa5aXJE
+aks-infyservice1-40202327-vmss000007,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,13,"reporting, 13 monitoring issues",vTmUMoiXLmLabhc9PzjbbMJZpzE
+ISVBK8CL1T15.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",Ds2l4z9tXBjV6ULdB0W6OK5XbAs
+isvjfrogp02,2026.08.17.0625,1.2.50,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.29,Yes,3,"reporting, 3 monitoring issues",b5dKoBX5etB6uqY9oeQ3IRIlEIQ
+ISVAK8CL2T01.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",9vBeQQ3gIGLfd8UuUm_iIEktX3g
+isvrkidpp05.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,8,"reporting, 8 monitoring issues",KS3p2RPlH4f3L09lx6AVq6it3xA
+ISVAK8CL1T12.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",c_CB-b6jehYFgf9gf0uvjexEVfw
+aks-comstationp1-38180324-vmss000000,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,21,"reporting, 21 monitoring issues",bpogi5yg1CNLIX8N05xuGBTORs4
+ISVAK8CL3P04.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",EmdEijmUt5G5UtoIB6gxofOX0QQ
+isvaoc2p07.isaoc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,1,"reporting, 1 monitoring issue",kVtxueRrAmJbzvtEhn3Vx1e_zzw
+aks-angularprod-00282667-vmss000016,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.29",Yes,19,"reporting, 19 monitoring issues",DlC1hL1xL66pSMEJBHbSp37A2Ms
+aks-infyservice1-40202327-vmss000003,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,13,"reporting, 13 monitoring issues",EY_jX1BcVyCOUxzirc_6fffyg4c
+aks-edgeprod2-22874514-vmss00000D,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,4,"reporting, 4 monitoring issues",DGbDBlicCzVFrWoUcEY9xX3SAnw
+ISVBLDANGP02,2026.08.17.0625,1.2.34,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.24,Yes,3,"reporting, 3 monitoring issues",gfs5Xrmxx2gDm-UiNotShPOrzEg
+aks-angularprod-00282667-vmss000021,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.29",Yes,5,"reporting, 5 monitoring issues",DkIvxnDW481DE0wh2aUrZFKIG9U
+ISVBK8CL1P02.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",VKNHP3Qfcws-vSBHN9zU_d6tSTg
+ISVCLS2WP05.ad.infosys.com,2026.08.17.0625,1.2.53,N/A,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,56,"reporting, 56 monitoring issues",QdVEcCzf5dF0cK7q3r_lzdEmfDI
+aks-edgeprod1-40831597-vmss00000K,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,4,"reporting, 4 monitoring issues",pYT2ZaU74zD90uAZ4iDx-kPF5Og
+isvaoc2p04.isaoc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,H9feaXfTYXXbQ6wIRyam2LQ4LKs
+ISVAK8CL2P04.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",AnycJiEoERKKt9FTDlEKR4JZVM4
+ISVBK8CL2T14,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",6G7kihuSmRFJjoBkv3dpAhlUboM
+isvidpjavabld1.7,2026.08.17.0625,1.2.34,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.24,Yes,1,"reporting, 1 monitoring issue",ShW2k0Urs_aviOa_ymP4pCeLVPE
+ISVBK8CL3T12.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,11,"reporting, 11 monitoring issues",s0R9u4FDCc9mOJcJx-0zdsJuRpo
+isvak8cl1p23.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",6TqnDPpB1jrXKg8hYEPPDHDmTTQ
+isvaoc2p05.isaoc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,1,"reporting, 1 monitoring issue",g4FZd9Cvssefng0ujGKfjNlwjWI
+AZSINICEEELST02.infosys-cloud.com,2026.08.17.0625,1.2.26,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.18,Yes,5,"reporting, 5 monitoring issues",9C_k0rO8XDPfcKSQAfJG442pSxs
+ISVAK8CL2T10.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",fZFBLOzmVAGUDOXFddc81ZM0BOc
+isboc2wt04.isboc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,14,"reporting, 14 monitoring issues",HWg0fHBp6l1jcjisDcmEegnyDxw
+ISAZCIPELSP05.infosys-cloud.com,2026.08.17.0625,1.2.40,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.27,Yes,6,"reporting, 6 monitoring issues",0mAvSLyZ_ZGHB4F2v33n9oGSsJA
+ISVBK8CL2T04.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,9,"reporting, 9 monitoring issues",plVZoabaqQbKT_JaupjJAMB-BzE
+ISVOSSELSCHP02,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,2,"reporting, 2 monitoring issues",m6aXSGlrjIMCSEmgkKZ8CrNZzmg
+isvrkidpt02,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",wqAkkVbx33RKa1RRHXwhR-U3G4o
+ISVAK8CL1P09.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,8,"reporting, 8 monitoring issues",m6wMHp4J_qGC9tDt8JGLTQkq0zY
+ISVOSSELSCHP01,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,3,"reporting, 3 monitoring issues",scXA-vQbiYduj9nfSdbSY6-qWfw
+ISVAK8CL2P10.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,11,"reporting, 11 monitoring issues",x02p8Tz7-SFxIaG47C2IQ8Tw5BI
+aks-angularprod-00282667-vmss00001V,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.29",Yes,15,"reporting, 15 monitoring issues",dEeTF-m05SxEKKFb0QIzQprdkVI
+ISVBK8CL1P05.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",xwRX20PC8kDUy2zZkk2qqi_hsNQ
+ISVBK8CL2T08.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",vac-JBJYQbCOiJIchKKcum3Fd6k
+ISVAK8CL2T04.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",oOMffw6ZEO2wjAR5pUSn4XICmtg
+ISVBK8CL3P09.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,25,"reporting, 25 monitoring issues",VHCqlyrguR9vmY0ItCdM9bF15T4
+ISVBK8CL1P03.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",5HgwH8FgUGqVvs5zwcUUgCqrat4
+ISVAK8CL1T08.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,9,"reporting, 9 monitoring issues",ZJwRYEjG919xL3VHutKtrHMifQY
+ISVAHVAULP05.4,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,3,"reporting, 3 monitoring issues",UcQErs0YBZ8UL3V_73zEE1wX3SY
+ISVCLS2WP04.ad.infosys.com,2026.08.17.0625,1.2.53,N/A,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,8,"reporting, 8 monitoring issues",RQV2SqEiaBTCkAD-lXdeHe0TZ-A
+isvboc2p05.isboc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,AT2kJEH4LakH9LKWAUk2JuOcI2A
+ISVAK8CL1P02.ad.infosys.com.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",tp-dxtcVNZEHMf8DzTNDLrMjZjM
+ISVBK8CL2T09.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",fLs_fjjAwL70cCN-2XoSgjyAhxU
+isboc1wt03.isboc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",T5AfSxJop5PADTWfWQeuXL4ZSSI
+ISVAK8CL2P08.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,9,"reporting, 9 monitoring issues",mPnxUGO5PzCsjWAhy5SwkJddmeE
+ISVAK8CL2T02.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",8eC3AA24UmziVYOzNrbmKidCfTQ
+ISVAK8CL1P04.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",AuX8nUJUmDRcfMsT8AyRto22CZA
+aks-bcmsdrmgmt-49710004-vmss000000,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,8,"reporting, 8 monitoring issues",-awa8Vllm-HJFXG5e0K1Uj4R3Ks
+ISVAK8CL1T15.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",jiWUTZVsZaVzTia3vpewqbJNn7U
+ISVBK8CL3T08.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",vFm1uUvdA7XE4JvfE3yUsfaRsrY
+ISVBK8CL2P01.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",ykPllZnSlO2mRsh_tXtTeRTPvrM
+isvaoc2p01.isaoc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,OtUA1pwrm_lIjt-o6I2xIdSxw18
+isvboc1p06.isboc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,HsZYKd0ts0DWHJd0-zObP0N6hjw
+isvrkidpt06,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",kbMq5TT9kxeNqlSw1zjhQbWhn9c
+AZCINICELSP04.infosys-cloud.com,2026.08.17.0625,1.2.40,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.27,Yes,5,"reporting, 5 monitoring issues",OaJKrjmCY9V6q_dTMTtUvOyqGVE
+aks-angularprod-00282667-vmss00001O,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.29",Yes,40,"reporting, 40 monitoring issues",kJYXlxTc2SD8BHzzE7zTYZSeXOA
+ISVBK8CL1T04.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,12,"reporting, 12 monitoring issues",IOOZRDGF84-48mwMf9oqkuqAj5Y
+isaoc1wp03.isaoc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,1,"reporting, 1 monitoring issue",c1HlMf7hAYYD3dyBfgmg8PzLa2E
+isovehostdt007.isoveclsb6tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,6rWqutFZl8bC9HQ5vXICAkZfRZY
+ISVIDPDEPP03,2026.08.17.0625,1.2.34,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.24,Yes,3,"reporting, 3 monitoring issues",K4mBkPOSzZrZg9w3RiYrta2EsXI
+isvrkidpt07,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",nOPCK-TsFOjh-LSuia26CoHJwUU
+ISVAK8CL3T13.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,12,"reporting, 12 monitoring issues",R69zkB_q7QiTTY7CQGxqtNo0K08
+isvboc1t01.isboc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,2kINjYMbQ4GBOWhIoTCjpNZ_CDg
+aks-angularprod-00282667-vmss000018,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.29",Yes,22,"reporting, 22 monitoring issues",sSMZ7LLYzXpGgONRvKYiAI6NW0Y
+ISVAK8CL2T03.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",aRPzWDyndYxzZuuQ-5usjmNxf54
+aks-streamset-36909114-vmss000001,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,4,"reporting, 4 monitoring issues",vvHC842w1_26jSb70vugw-FxiYY
+ISVAK8CL1P11.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",LWUe9_oUtdz02FQq1NjpO43-4JI
+isaoc1wt04.isaoc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,11,"reporting, 11 monitoring issues",9pvqU9RZDmqCQiasPDTWuoJfWcM
+ISVAK8CL3P03.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",YUnztoHExrwqfbeBl2h6GqiG1EE
+isvboc2p01.isboc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,NX_NdGapU9CWIi_wbx5K-DIpRm4
+ISVAK8CL3P02.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",BKme4ECnLX0pH5SusSJYjr_3uqk
+isvboc1t04.isboc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,xpN3qeDuVonHlUo-MTk2XFl_ypc
+ISVAK8CL1T04.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,10,"reporting, 10 monitoring issues",pbEjR5HWYPOTvWpDYRj5v7U9fO0
+aks-infytravel-26622229-vmss000000,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,12,"reporting, 12 monitoring issues",-XMcbqwIZmU8fSHezLbBTu2CQ3M
+ISVBK8CL3T14.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,13,"reporting, 13 monitoring issues",eNGbv4lDneynl4osNNqCd20lZFk
+AZSINICEEELSP04.infosys-cloud.com,2026.08.17.0625,1.2.41,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 11.0.28",Yes,5,"reporting, 5 monitoring issues",aTQRAwWNZQ_KDVCDEAF05w2pLFk
+ISVAK8CL2P16.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",yfxfKH1OpLyyC30DHHEdN-Kpe_E
+isvrkidpt03,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",AKqrB_oWrJTWElxodKYjj_JtxZo
+10-64-28-18.calico-node-metrics.calico-system.svc.cluster.local,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",hELf1KumZkkZ4I909abieMuC_Ao
+ISVBK8CL1T09.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",NQZXQC1T4YNc7gWjY6TcSDvxCJ4
+ISVAK8CL2T13,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",nA4PizdI5pxjiSLQVW_LSlaCJm0
+ISVAK8CL2P13.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,13,"reporting, 13 monitoring issues",-P5ToBBKnnIQXj_laey1xb9X4bE
+ISVBK8CL3T07.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",euzkiZL1ONhXfiK9NoOlvxhfJlI
+aks-angularprod-00282667-vmss00000Y,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.29",Yes,25,"reporting, 25 monitoring issues",rvMD_ScUetwsyb_A4v7jrfDHREM
+ISVBHVAULP03.4,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,3,"reporting, 3 monitoring issues",-h5pj2gfwxWtjjDiHwN7hD9Jj2A
+ISVBK8CL2T05.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",MMFkcMn8lMb8ABSc1SFZBbRpvyA
+ISVBHVAULP05.4,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,3,"reporting, 3 monitoring issues",FIxOGLgSgYYfX8LXogPPT22HnVY
+ISVENTVLTT4,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,N/A,Eclipse OpenJ9 11.0.17,Yes,3,"reporting, 3 monitoring issues",SiVp7gLeYLWIi290cRtyHJNz1lk
+isboc1wp07.isboc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,wrZGNcSmTkofGEwhz610UzHXirc
+ISVBK8CL1T06.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",ksicemnc7V3nA19tRVLGYLCyNkk
+ISVBK8CL3P06.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,30,"reporting, 30 monitoring issues",_0UiN1Xs7DFXCfhBfl9996AYkmk
+ISVBK8CL1P16.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",XZI-4-ZXjR8PrkJ9rPzVkepLnU4
+ISVBK8CL1P17.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",AA5lB8IE0vTPPEG7fjUAkwKwAH0
+ISVAK8CL2P05.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",UmmTmVGu0A10oI19DWy3rmbMMC0
+isaoc2wt03.isaoc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,10,"reporting, 10 monitoring issues",kTidhYXS0dpZYG_ZpQEh70O3kSk
+ISVNGK8T106,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,3,"reporting, 3 monitoring issues",5YSRg43TuGHiNnx1QaUh8YOvajg
+isvaoc2t05.isaoc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,gDJqBETlWDN1OHJKpiG1aqZPDhI
+ISVBK8CL1T19.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",rz-c1ExCX630K4IEDG5Uz7j9o3o
+aks-angularprod-00282667-vmss00001Y,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.29",Yes,30,"reporting, 30 monitoring issues",7xdJChfGmpPHckVwG8u_0V0wqGs
+aks-infyservice-42809677-vmss00000K,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,16,"reporting, 16 monitoring issues",4OqgaR7PanFZuI9bRldhWNs74g0
+ISVBK8CL1T11.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,10,"reporting, 10 monitoring issues",VSrmaRGUgrNTUM0tkirLCEwuvug
+aks-infyservice2-22682848-vmss00009J,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,19,"reporting, 19 monitoring issues",v_w-lbdbfB-xJ90dj8lcOy0OC64
+ISAZCIPELSP02.infosys-cloud.com,2026.08.17.0625,1.2.40,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 11.0.27",Yes,6,"reporting, 6 monitoring issues",rQQ3HHssYao_BYlVXf3z5JsRA4M
+ISVAK8CL3T06.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",m3IEacCALN3Cpu3MlV1bSsYMpho
+isaoc2wp04.isaoc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,TpnWoPgRpwEgPv-a6hEJvEM9bMA
+ISVBK8CL2P07.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,9,"reporting, 9 monitoring issues",a_b2qjOknA2Vwk2V_-yL5Teivac
+ISVAK8CL2P11.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,9,"reporting, 9 monitoring issues",6eVa7pomhMLUg3p0uONt_IM_kGc
+ISVAK8CL1T14.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",Ig1VZNlDM1nfFPxr0HzYW0HWAFs
+ISVCLS3WCFP01.ad.infosys.com,2026.08.17.0625,1.2.53,N/A,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,10,"reporting, 10 monitoring issues",3KLH350dRkWz8db6cEPjJZ_XqEw
+ISVBK8CL2T11,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",gwI0d9LIt5dD--lhLsa7HtNNy1U
+isovehostdp002.isoveclsb11prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,2n2o5f8qvt38KmiShdnF1wOgFtQ
+gke-isgke-test-aiapps-f288d342-iwg2.asia-south1-a.c.cs-isgcp100-epm-aisvc-test.internal,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,1,"reporting, 1 monitoring issue",j-kzKhUMUDIcyPqn5kAHmdT-vK4
+AZCINICELSP08.infosys-cloud.com,2026.08.17.0625,1.2.56,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,5,"reporting, 5 monitoring issues",vCgkzv3h9KYv_pYD1esq1P5nAIA
+isvrkidpt04,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",TJZKhxXV6pnpMv5gxpzbVnUWyhY
+ISVBK8CL3P17.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,9,"reporting, 9 monitoring issues",4WAeSowiMYRNtgSn8EjanRG6Fes
+isboc1wp06.isboc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,1,"reporting, 1 monitoring issue",lCYddWeTEhA_Fi12y0vl3oLUmcY
+ISVAK8CL1T18.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",glRGfPVtoXQiefWN4L8MjJyj8uw
+ISVAK8CL2T17.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",wKwTgCwfSteKK21tJBri6ih8Otk
+ISVBK8CL1T12.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",eXwOsgtdxeq8mW_DTnkK3c-PWCs
+gke-isgke-prod-aiservices-2-bbd521bd-m96t.asia-south1-a.c.cs-isgcp100-epm-aisvc-prod.internal,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",x3TvCsJ5znbezHuyAcXqO-N6Pjw
+ISAZCIPELSP03.infosys-cloud.com,2026.08.17.0625,1.2.54,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,6,"reporting, 6 monitoring issues",v9c--2z_XyECsfn8wy03R-Z9RCE
+ISVCONFKAFT01,2026.08.17.0625,1.2.27,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.18,Yes,2,"reporting, 2 monitoring issues",LF1DvYJJ79MwT1sFaZHh9C-FG48
+ISVNGK8T105,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,2,"reporting, 2 monitoring issues",2wBW3RSY_chdj3A0WcCD3bu3mDk
+ISVAHVAULP02.4,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,3,"reporting, 3 monitoring issues",pnz1pEnW204vkG0s_ipVXcOSPJg
+isaoc1wp02.isaoc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",vQG3C90LLcOwi5IOwBQvBQEQmhM
+ISVBK8CL3T04.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,8,"reporting, 8 monitoring issues",g9jx12VDnI64393LlNmgXvGg1ho
+AZCINICELSP01.infosys-cloud.com,2026.08.17.0625,1.2.39,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.26,Yes,5,"reporting, 5 monitoring issues",LjneyXCGYzSMv2JbYEJxM0_ditE
+isvak8cl1p24.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",NvOSmLgH19yOGyV_damk96g5y1M
+ISVBK8CL2T16.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",jwHdF-X5jKmC3fJ71eancfVB71w
+ISVAK8CL3P17.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,8,"reporting, 8 monitoring issues",qIXIJbKr5CdPnY7rTzV0h43vMRw
+isaoc1wp06.isaoc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,wa5TAnv7kRaPvOUEC9B7qwNdrCY
+isaoc2wt04.isaoc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,15,"reporting, 15 monitoring issues",BCMXHJXofw_xl1p4HV_ctjOosBQ
+gke-isgke-test-aiapps-f288d342-nifv.asia-south1-a.c.cs-isgcp100-epm-aisvc-test.internal,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,12,"reporting, 12 monitoring issues",3mwYR-Q7cgeMeH_i5PqbM2nZhec
+aks-angularprod-00282667-vmss00001H,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.29",Yes,29,"reporting, 29 monitoring issues",JYtTs1isvINCD7s5PDqcbLYPkbA
+ISVEMUDHRAP03,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.18,Yes,3,"reporting, 3 monitoring issues",XbKdDnlgzXutdzRVIO4RQ-ZaC8M
+aks-infyservice-42809677-vmss000000,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,27,"reporting, 27 monitoring issues",Sro3ZVXoAIK0P6-wTClnhm_N5uw
+ismvk8ft001.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",lab3RE69us-9H9Ja3E186AuyFzY
+ISVAK8CL1P05.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",V-UkS2eJEIMLmLiUM8eSnnQKDFc
+ISVBK8CL1P12.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",fsmQP3pqsBKpEZ_W_pPxUf1NqzM
+ISVENTVLTT2,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 1.8.0_362",Yes,3,"reporting, 3 monitoring issues",ZL-BAceSClRKI1Zgw3xK-3YepxE
+ISVBK8CL2T01.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",gUC8LhNL1QY5o8KLEx0daccCcyE
+ISVAK8CL3P05.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",nlCNmea_UeqLBbb1OqDcmJDwi_w
+isvjfrogp03,2026.08.17.0625,1.2.50,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.29,Yes,3,"reporting, 3 monitoring issues",UihhiI5uXAxx3TuMhNzqTzGfTKE
+ISVAK8CL3T03.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",CvqOjE8-Zp_2P7bF4rJB9kvN1ec
+ISVEMUDHRAT01,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.18,Yes,3,"reporting, 3 monitoring issues",tLhSRpezC-UJxRaBxAgnJsRCGyc
+ISVBK8CL2P13.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",U6TzK9ogJPMEJA2C1y4sdfbwEAs
+aks-infytopaz-68082563-vmss000000,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,51,"reporting, 51 monitoring issues",G4d-FKavP4UgiJjfDS6O_AOKMWk
+ISAZCIPELSP04.infosys-cloud.com,2026.08.17.0625,1.2.40,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.27,Yes,6,"reporting, 6 monitoring issues",-lWpQH7xk__waYrQKo1Wa_XWTeA
+ISVNGK8T110,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,2,"reporting, 2 monitoring issues",zvIJWWC49m4kpo-KOkoLN42kEKg
+isvboc1t05.isboc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,FK0EKm6_Y2ylZM8XMu5mxA1qGmg
+ISVBK8CL3P16.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,9,"reporting, 9 monitoring issues",OSHSF5TFhPMi18yEyms7mwH3LK0
+ISVBK8CL1P13.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",E1dxVuODNsE-7IePRsUrg2ovHgY
+aks-infyservice1-40202327-vmss000000,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,10,"reporting, 10 monitoring issues",-ed-cq9xcveXv1BSLVub_QhwO5o
+isvak8cl3t16.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,9,"reporting, 9 monitoring issues",AA0oMlDBzlyotJPijEKZLQsUTow
+aks-angularprod-00282667-vmss00001I,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.29",Yes,24,"reporting, 24 monitoring issues",tY_PZcwNTAuhmWNddzeqnbDeL7w
+ISVAK8CL1T13.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",P165riUVBX72Bw8ipFj05nCVRZI
+isovehostdt006.isoveclsb11tst.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,1,"reporting, 1 monitoring issue",FTTo7HVN2b8_6JLqPYpe2VXWEvc
+isvboc2p07.isboc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,R2HJPGubxYTV_xHtCw6Wy8VwvOc
+AZCINICELSP05.infosys-cloud.com,2026.08.17.0625,1.2.40,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.27,Yes,5,"reporting, 5 monitoring issues",LUBxWTXRWV4F1whhD0p9GDHBEns
+gke-isgke-prod-aiservices-2-bbd521bd-t1oz.asia-south1-a.c.cs-isgcp100-epm-aisvc-prod.internal,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",_IsbAs53kFFnxlTz2eg_Aq_6e24
+ISVBK8CL1T05.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,10,"reporting, 10 monitoring issues",drCJHkbPfk6W1e9wL4nmAPNstA0
+isaoc2wp05.isaoc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,1,"reporting, 1 monitoring issue",n8qj6CJ92xSURqZMfqL83lP9U4A
+isaoc2wp01.isaoc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,D_TVTVLZnIvwFAuxEIWlAiry0Uw
+ISVBK8CL2P05.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",6nKHtoWTTT54nRsIbNKCkBm0oVs
+ISVAK8CL1T10.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",5E3nq1CWXMaUNtWJ50MFM3yUDbA
+ISVBK8CL3T09.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",5f2UvYAA8SCL7BKRh9B4ldO1QAg
+gke-isgke-prod01-aiappsprod-f30f015c-imij.asia-south1-a.c.cs-isgcp100-epm-aisvc-prod.internal,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",IrqVZB7aHOdLRhbgIsI0JQ-4aHg
+ISVBK8CL2P04.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",EBYjwUzyEcp-5IzDOT4nPNCkvFI
+ISVCONFKAFT03,2026.08.17.0625,1.2.27,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.18,Yes,2,"reporting, 2 monitoring issues",atcAbyFahZmrhaa8IiLmqigzIYg
+gke-isgke-test-1-aiappstst-17350944-nv7m.asia-south1-a.c.cs-isgcp100-epm-aisvc-test.internal,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",zUk7or-PeKsgA-C_OhzTP97OQtY
+ISVBK8CL3P13.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,10,"reporting, 10 monitoring issues",2TlT0y8emKfoWwNchuCgoVmNtDI
+ISVBK8CL2P08.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,14,"reporting, 14 monitoring issues",ZnZyHn0jaN0_Wu56ucMB9iIAgP8
+aks-infytopaz-24181578-vmss00007S,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,36,"reporting, 36 monitoring issues",WJAf-rM6paHbsC7KYCxnGHNo_kc
+isvboc1t07.isboc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,2Uc29lyKZpDELKt8BOo6MtOdcGc
+ISVAK8CL2T11,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",kcsKLNmFbZ8n0gTBjwAPiUnT52Q
+aks-infytopaz-24181578-vmss00005Z,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,20,"reporting, 20 monitoring issues",2CjYVIfVjSiqpTJl5Uu61R6rTuU
+aks-infyservice1-40202327-vmss000002,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,10,"reporting, 10 monitoring issues",TY2hOgVogvAzCLJB6TYN-sZry04
+ISVOSSELSCHP04,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,2,"reporting, 2 monitoring issues",5ErjkFkRxiJLA94GWWmvtzLv1JQ
+ISVBK8CL2P18.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",enuwXDZ77wASBIAqhaiCQ3qMnDo
+ISVBK8CL3P15.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,17,"reporting, 17 monitoring issues",1lpBhfGzXEeQ1aKyY6cJvXxNfn8
+isvaoc2t01.isaoc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,fyN6CIAKne9Ujm00KG9DaUH3CNQ
+ISVNGK8P103.7,2026.08.17.0625,1.2.34,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.24",Yes,2,"reporting, 2 monitoring issues",xI3W--ryh7rJaMlKNb1tLdM7sWM
+isvaoc2p06.isaoc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,0q2ftKY0CDoba8Lx_N_BVpswS0A
+isaoc1wp04.isaoc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",OOUcr0_VRYuJFKSOKg-eNaGa6nI
+ISVBK8CL2P02.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",bTU6ArOBzOYpsuXDSGL3a9VStMY
+isvboc2t03.isboc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,uty8hIphzHrNV5wH9iA0QVtejOU
+ISVAK8CL2T19.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",K5ixh-6wvDew4HuUok1MJ0xZHBY
+ISVAK8CL1T02.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",PbZOUx8bPrLlYIExliOGxtw-HQ4
+isvaoc1t02.isaoc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,Z_K3JatXxe0CtsQ-rGK4RctEIbw
+isboc1wp02.isboc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,1,"reporting, 1 monitoring issue",wFSiWNiWh5Woy3aaZL_nUOYLFhQ
+ISVBK8CL2T19.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",AtDXbr9kmUmMKxbPUpuM8fS8zEU
+ISVAK8CL2T08.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",FKGaE3BX_0whI7fjRXETKu1f4IE
+ISVAK8CL2P03.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",ry0z1eIdoYkIg1DRLYkWGGohpMY
+AZSINICEEELSP02.infosys-cloud.com,2026.08.17.0625,1.2.41,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 11.0.28",Yes,5,"reporting, 5 monitoring issues",cjs8b6PE0jguyMdn_obGAkNxrgI
+ISVENTVLTT6.4,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,TRACE,Eclipse OpenJ9 11.0.17,Yes,2,"reporting, 2 monitoring issues",2CKKbCvKlAQ1jDUPNJZ7X8ruZFw
+AZCINICELSP15.infosys-cloud.com,2026.08.17.0625,1.2.56,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,5,"reporting, 5 monitoring issues",WK0zGv0gkXQo54PdweH2Y1JIrNo
+ISVBK8CL3T06.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",D_Iz_rCnlUPi8W8zMzZL0zMUyUo
+isovehostdt001.isoveclsb6tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",pQwGNX0LwGJnkZqhX2fyUtqdkbE
+ISVBK8CL1T03.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",iWpu1BRpw2nJNLcdrr_Py393B1A
+ISVALERTDLP01.ad.infosys.com,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,2,"reporting, 2 monitoring issues",_9wgCIElRH5oImR2rYquiPEAWyM
+ISVNGK8P102.7,2026.08.17.0625,1.2.34,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.24",Yes,3,"reporting, 3 monitoring issues",fR53TU5xtCYTBvtoXU1tqXQ4GUM
+ISVEMUDHRAT02,2026.08.17.0625,1.2.36,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.25,Yes,3,"reporting, 3 monitoring issues",9zjfwxeFtufQLd5IoKP19_QFwCQ
+isaoc1wt02.isaoc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,16,"reporting, 16 monitoring issues",KLREi_lHV5wffJaB7ia52wBUhug
+ISVBK8CL2T15.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",CWWcv_lsiJLtX8VYb2TpwNAL_WA
+isvosselschp06,2026.08.17.0625,1.2.26,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.18,Yes,3,"reporting, 3 monitoring issues",6G_HUa9l6H4d3F0tAe6dwbOWGRY
+isvaoc1t03.isaoc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,4gwUgv_kEhWTjZFLWmswhtOs0KQ
+ISVBK8CL2T12,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",gW6pQvyf56E7Q41DfYsz2rtDcVc
+aks-comstationp1-38180324-vmss000001,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,17,"reporting, 17 monitoring issues",lFxJa4UckpSceL7JZ_SpscNdlFs
+ISVBK8CL2P09.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,13,"reporting, 13 monitoring issues",7hoxiFwVaIe9YmkhaepETIZJqtA
+ISVBK8CL1P22.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",2WNncRAavUo9rWoa-vj10N86_DA
+isvaoc2p02.isaoc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,BKR2XqLI_VGm1WlHb17yvM6w3to
+ISVNGK8T104,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,2,"reporting, 2 monitoring issues",B5zgO-QSo0ztM1chbnMlSqbSphw
+ISVAK8CL1T05.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",lFnzbSOpehx2grnPuIPqD6cFDRg
+ISVAK8CL2T12,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",qTnhqQc8pjIWL8zmoOurFAVRAxw
+isvak8cl3t17.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,12,"reporting, 12 monitoring issues",XBCKEvOnwoj4xexTFSIIGUzcUdU
+ISVBK8CL1P14.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",z6L6JhDlY_mVp3gi_-v5rrgan2o
+ISVBK8CL2T13,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",DxesQyZBLOK1LaViJjO5Aq1b2gw
+isvboc1p05.isboc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,sN9Qs2yLi5Mt8l87eo83-o0euEY
+isaoc1wt01.isaoc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,9,"reporting, 9 monitoring issues",idgzeC1vaSK1oE4d6wPXqVnKkRA
+isvidpjavabld2,2026.08.17.0625,1.2.34,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.24,Yes,3,"reporting, 3 monitoring issues",-8xsmAiOQNjBIU-LEpDy-b0VaZU
+isvboc1t06.isboc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,M1AqSJxq_0Dbv2QX2Ts_ub0zS34
+isovehostdp007.isoveclsb6prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,1,"reporting, 1 monitoring issue",4MKSyhG6uXENJSyT74hkOmPqZs4
+ISVBK8CL2T02.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",shodxGTMYl7Stfg-RsufVgwEVWg
+ISVBK8CL1P20.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",GYlXrAPWBJAJY2L1_2zOjpWiwZE
+ISVAK8CL1T19.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",M1h7ey1-8dwluQB1FujsWSQA5PY
+ISVENTVLTT1,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 1.8.0_362",Yes,3,"reporting, 3 monitoring issues",JjOrolHkaMS6YxcpP1EYA96U5rs
+ISVBK8CL3P07.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,32,"reporting, 32 monitoring issues",1LBQLLJyUjDwW3d9ivMA0Wlj66Q
+isvboc1p03.isboc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,qkSo1tssOR6p6FGyysS2vLHPjzM
+isboc1wp05.isboc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,1,"reporting, 1 monitoring issue",Spz6onS1ugjwg4f1u5CISCn9vS0
+isaoc2wp07.isaoc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,h5jiTrsXHsoN2cdbGrWlKCLaU1Q
+isvbk8cl1p23.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",zQo98UVX-id1UXgALEEUC7yrJXw
+ISVNGK8T102,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,2,"reporting, 2 monitoring issues",BdlcNrUay5Ms3SLw6ieJJltp8xQ
+aks-angularprod-00282667-vmss00001F,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.29",Yes,25,"reporting, 25 monitoring issues",27MCwSCyrB0jvwcwP5d5RumegyA
+ISVAK8CL3T04.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,11,"reporting, 11 monitoring issues",EGngLpePfY8I6eQfSJ1KN7aCLtk
+isboc2wp06.isboc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,4kFARfGHQqV6-3SXoBxGxvasA48
+isvrkidpt08,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",A7d6ci0CJrDrpMVaMCagRx_uPYs
+isvbk8cl3t15.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,10,"reporting, 10 monitoring issues",nw05MkFK_eQXFDg780cErKfpO_g
+AZCINICELSP10.infosys-cloud.com,2026.08.17.0625,1.2.56,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,5,"reporting, 5 monitoring issues",hOv-hM3wP2rpep-C9pG3seMZnYk
+ISVBK8CL3P02.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",5fvr3GfN4GSCGGEQJonz7bfFRBY
+ISVBK8CL3T03.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",13VZ6CZpjBFzrOKdcWEZReSMfMY
+ISVEMUDHRAP02,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.18,Yes,3,"reporting, 3 monitoring issues",ZXABqeu7mLf4zSpVSr2NEqYhTqg
+isvaoc2t02.isaoc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,Nx8bg9Fp5bLfFS2WZZUZ5-Xfl7I
+ISVAK8CL2P18.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",E0ZEaYuwc_hAvkYR-CvckQm3fDM
+ISVAK8CL2P09.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,8,"reporting, 8 monitoring issues",l7KZdi9QKE-yJMJzc_sEEXiRfuQ
+isovehostdp004.isoveclsb11prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,1,"reporting, 1 monitoring issue",4lEYV4yK4HCL3szJ63EcX-xpQwk
+isvosselschp07,2026.08.17.0625,1.2.26,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.18,Yes,2,"reporting, 2 monitoring issues",IrpfydtfWdDFlA9Frc5rGP0S5yQ
+ISVAK8CL1P14.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",phpi3aHt7WcMIaMfnQDH4U4YnWg
+aks-platform-14277729-vmss000002,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,8,"reporting, 8 monitoring issues",Sxk6vrXE01QbVnvjxoq6QOHXIeE
+isvboc2p04.isboc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",lbQZyNWuCWjPYrsVWudmVyO7yAQ
+ISVBK8CL1T02.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",xrlGYPYle9h1IUmnu2mULXVnPw8
+ISVNGK8P101.7,2026.08.17.0625,1.2.34,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.24",Yes,2,"reporting, 2 monitoring issues",Djnx9J9nyhyxEoNHEle7J2ql7lY
+aks-streamset-36909114-vmss000000,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,4,"reporting, 4 monitoring issues",kSA-imSRoSfaa62g1UROg_3ZZFE
+ISVAK8CL2P02.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",8kNUfI_f6FXf-2ey25np7VfyEqM
+aks-edgeprod2-22874514-vmss00000C,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,4,"reporting, 4 monitoring issues",_qGfp3aKBYZfmIkUiJe-MQGGQ8E
+ISVAK8CL3T02.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",W-B0y1mbavI69517Zss6JEP6nMM
+isovehostdt003.isoveclsb6tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",zP-JXNHiab1ROcRxttgZkW_8NE8
+isvboc2p06.isboc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,T59G4_zlGZt3A-qmd1DILbrwZXI
+isboc2wt03.isboc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,14,"reporting, 14 monitoring issues",zrMqjFEywbVfz-9kAipljLyh6fA
+isovehostdt008.isoveclsb11tst.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,4,"reporting, 4 monitoring issues",L9OdqdmtfLgMS-f0KI9mxiqnZsk
+isvidpdepp02,2026.08.17.0625,1.2.34,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.24,Yes,3,"reporting, 3 monitoring issues",nKbpwZMRn6qjwrYILyxmaqcigYk
+isvaoc1p07.isaoc1prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,Urt64HhUIC5oU-dqQrCnksyFeFY
+ISVAK8CL2P12.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,8,"reporting, 8 monitoring issues",tLtIvM1WX8_yMUelvHyD1o1SJEU
+ISVAK8CL3T10.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",1S5jJEptgQs6nY6FRhRPrlwirF4
+isovehostdp006.isoveclsb11prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,1,"reporting, 1 monitoring issue",ZxwyzpT3b94G_KQ79DOJG4BQsac
+isvboc2t07.isboc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,vVXCGDwjC-y4rQgEutqSekZpY2M
+ISVAK8CL1T17.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",d20c4ExAKUstvwMmrRYdeoVCtLk
+isvaoc2t04.isaoc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,1,"reporting, 1 monitoring issue",lBijrjoBCxc4Bx1-PH_wNUCJgfk
+isvboc2t04.isboc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,e-6Yp9w4SNk4hMG_emLt2utM454
+ISVMONGDBT4.ad.infosys.com,2026.08.13.1253,1.2.25,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 1.8.0_362",Yes,10,"reporting, 10 monitoring issues",OLQFZtM15d68Oa9OF_ep3QbNO3M
+isvaoc1t04.isaoc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,vqjja5t7ZlLiyLsvFepIjDJ7k1I
+ISVAK8CL2T18.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",crdVTAzGrMWZUiJksFq9f5WZMEY
+ISVAK8CL1T09.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",uV8DFASTXfo_9lou4xOM6X_FCS0
+isovehostdt004.isoveclsb11tst.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,1,"reporting, 1 monitoring issue",MjHQLdQWDGsa77sr3EAeg2I8l3U
+AZCINICELSP13.infosys-cloud.com,2026.08.17.0625,1.2.56,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,5,"reporting, 5 monitoring issues",-T3adUK6DNp0Y6VVUcNcRTaDOzk
+aks-comstation01-89361951-vmss000019,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,10,"reporting, 10 monitoring issues",6k07hDpms8SXLulIOTlWj0-P0uY
+isvaoc1p05.isaoc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,TJ0kgLlrA42d90zhUlt13Xjj3Iw
+ISVBK8CL3T13.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",uAg4-pA-NRyf1utQW0mrVSI6KO0
+ISVNGK8T103.4,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,2,"reporting, 2 monitoring issues",RLgrTwaEb4vFkOs2kwL01qxeAWI
+ISVBK8CL1T10.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",JcTySH_iqdvJzfo5Y8doAscHsXY
+ISVAK8CL2P01.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",Y7bJ8vw6ryyTCVtn4breRSwPcBw
+ISVMONGDBT5.ad.infosys.com,2026.08.13.1253,1.2.25,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 1.8.0_362",Yes,10,"reporting, 10 monitoring issues",vP6a1OijEr2wKlgi3Q43beQgHec
+ISVAK8CL1P18.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",JHJ-rOZQGu51tEweatzm3v2R8VA
+ISVBK8CL3P01,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",D-DxywC8IAhKvfRfCvznHqsNGP0
+ISVAK8CL2P15.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",cXYIJmJ3lpKtrUkVnE12aSNy-qA
+isvboc1p02.isboc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,dMibYsvexipFE9yjChh-qQWoO3Q
+ISVAK8CL1P16.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",-1SpIxnXjbuVQ8xB2cLQcfA3pmU
+ISVAK8CL3P06.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,14,"reporting, 14 monitoring issues",3jm3DoCuTfglZqif4IqkCkKnuEg
+ISVAK8CL2P06.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,13,"reporting, 13 monitoring issues",mB1yNQ35YHc1R9EM3nJMFegBIiw
+AZCINICELSP06.infosys-cloud.com,2026.08.17.0625,1.2.57,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,5,"reporting, 5 monitoring issues",j0pNwjyrdTwXTXlgm2gD9GFMFCI
+isboc1wp04.isboc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,1,"reporting, 1 monitoring issue",pfBvC6DlFPQVGMg_-TTHLrcKK5g
+isvalertdlp03.ad.infosys.com,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,2,"reporting, 2 monitoring issues",J8qjzG6QuL8kvmflqOZsDYrslBw
+ISVAK8CL1T16.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",Bd-5i1_sp_MAHQqYihXuarytnyo
+aks-angularprod-71851792-vmss000002,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,22,"reporting, 22 monitoring issues",Bwi0_oshfKr841AmQROljVXQKZ0
+ISVBK8CL2P15.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",NWJyOGgm9YF0L-DMas3zK2haoSs
+isvidpjavabld3,2026.08.17.0625,1.2.34,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.24,Yes,2,"reporting, 2 monitoring issues",Ln9Rr6M5bXLtnrdh2S18SXhttsQ
+ISVAK8CL1P03.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",n8OGX8qnZnn9h7b68wx-R--vuUM
+ISVBK8CL1P04.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",cDE4j3FHIBB9aQt0b-4BXVH_w7A
+ismvk8ft006.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,8,"reporting, 8 monitoring issues",uEvB0EZoda2ii7R8ZRS3PwktnKk
+ISVBK8CL3T01.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",kw2lcPKRmkKsnjyateHbsb26Y0A
+isvbk8cl1p24.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",YwbQJyxDp7TsshFekAalAKRyXCg
+aks-infyservice-42809677-vmss000007,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,15,"reporting, 15 monitoring issues",XZwPP_0KGp9u42UHVwhmmB0AeOg
+AZCINICELSP03.infosys-cloud.com,2026.08.17.0625,1.2.56,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,5,"reporting, 5 monitoring issues",_Xn2swGHOnDZeBj7PbvzmR4y_0w
+ISVNGK8P106.7,2026.08.17.0625,1.2.34,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.24",Yes,4,"reporting, 4 monitoring issues",8OkEvMhSnax3OqWow2yhgXFEvVw
+ISVBHVAULP04.4,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,3,"reporting, 3 monitoring issues",V4B4HDK4RiGHJSxKGQLIxtdUPVQ
+AZCINICELSP11.infosys-cloud.com,2026.08.17.0625,1.2.40,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.27,Yes,5,"reporting, 5 monitoring issues",WLyhx9j9aim9YEgSC5f3aadSHD4
+ISVAK8CL2P17.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,8,"reporting, 8 monitoring issues",CQsL8IyELXfMGhB1KEj_1BkUZq4
+ISVENTVLTT3,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 1.8.0_362",Yes,3,"reporting, 3 monitoring issues",MfQ2feYSPRyw-_GG_VLGzmZMa7E
+ISVBK8CL1T07.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",V7AS7XyoR98_ZbyArsbgnAOXrHM
+ISVCLS2WP03.ad.infosys.com,2026.08.17.0625,1.2.53,N/A,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,54,"reporting, 54 monitoring issues",aQtjIyzqyNvE-WHjpJrfbWBOI_g
+ISVEMUDHRAP04,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.18,Yes,3,"reporting, 3 monitoring issues",pvexDFt9mUBOckHiEbHhfpmezHc
+ISVBK8CL2T18.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",PL6QmJxfJE3PT6VNmBHFAMp5E8Q
+ISVAK8CL3P01.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",KujuHYvYBPbXE40Zjm6PewhK2Mc
+ISVAHVAULP01.4,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,3,"reporting, 3 monitoring issues",XPly89L0KQPiy4QWkskoysr9xBU
+ISVAK8CL1T01.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",qDZkQVeWwFE_kjhfN8zBAZ3vg1E
+ISVAHVAULP03.4,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,3,"reporting, 3 monitoring issues",jybA_uZph8bTlXPfpDiQSc9YKq0
+ISVAK8CL3P08.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,25,"reporting, 25 monitoring issues",-WzMaMygY7ovBah-iz2yCul2Q8U
+isvalertdlp02.ad.infosys.com,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,2,"reporting, 2 monitoring issues",diyvQgy-xdmWiotJpiOkwhnMUq8
+isboc2wt01.isboc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,15,"reporting, 15 monitoring issues",d1QoCPIQI8r872OfP8o-2OR7gz8
+AZCINICELSP12.infosys-cloud.com,2026.08.17.0625,1.2.41,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.28,Yes,6,"reporting, 6 monitoring issues",gXMZeBDhJOELdxm67mSnVGOdphE
+ISVPGEDBT01.ad.infosys.com,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 1.8.0_362",Yes,3,"reporting, 3 monitoring issues",bTOtG9D6vZ7X8pOd1g4veT2fzDY
+gke-isgke-prod01-aiappsprod-f30f015c-w8tx.asia-south1-a.c.cs-isgcp100-epm-aisvc-prod.internal,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",L07ewz5dEOFYY1Z41_ueTQbFAvY
+isboc2wp04.isboc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,sWGTvcGi6ghLkhG8mdnmQ7ji6iU
+ISVBHVAULP01.4,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,3,"reporting, 3 monitoring issues",UotMPpF98C8PvC-GnPX3A1zPig4
+ismvk8ft004.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",ktKApte3xy5Ui7ibSEnzEowQ4uY
+ISVBHVAULP02.4,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,3,"reporting, 3 monitoring issues",vIOdsdC6A40OopsNZGNQIxWcOek
+isvboc2t02.isboc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,kBQbYSRGH0zES7jkVVUwiZLg2PY
+isvak8cl3t15.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,10,"reporting, 10 monitoring issues",1yu1RRTu28_i9tQjo0XZZ70VU4I
+isvak8cl3t18.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,11,"reporting, 11 monitoring issues",TQ0pYnWivMHJIMBSgg5fbnZRZuw
+aks-infyraitest-20591685-vmss000000,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,1,"reporting, 1 monitoring issue",yZgbnxSXh12-WQCQ7dKV65BfTHQ
+ISVAK8CL3T11.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,8,"reporting, 8 monitoring issues",JJif4PPJc2n3wlYg7g4K4CK3D9g
+isvrkidpp06.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",jJH1j2ITuepW6TpX7QCknYpgKhs
+AZCINICELSP14.infosys-cloud.com,2026.08.17.0625,1.2.56,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,5,"reporting, 5 monitoring issues",IuXBOZMGQNwewgJutw3HtxaYgz4
+isovehostdt005.isoveclsb6tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",wBoVzOW_0CO2LBel2yl8Po2b4tI
+ISVBK8CL2P19.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",fNTux2rNXc3QK4rtkyxWYn0P1Jg
+ISVENTVLTT7.4,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,3,"reporting, 3 monitoring issues",nPEyALjti7z2tQIrrUeosuww9s8
+ISVENTVLTT8.4,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.17,Yes,3,"reporting, 3 monitoring issues",Z-o-Bgex0h90ZYk535VMDP44Nhs
+ISVBK8CL1T01.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",yipnr5MVptNbijRcWkZ-K8LVXG0
+isvaoc1t05.isaoc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,HUw8cHsqlxCmV5nOSDY3aVrdhCE
+ISAZCIPELSP08.infosys-cloud.com,2026.08.17.0625,1.2.40,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.27,Yes,5,"reporting, 5 monitoring issues",_tBEE7H9oyV9M30bWJJ4F491DmM
+isvturbp06.7,2026.08.17.0625,1.2.36,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.25,Yes,24,"reporting, 24 monitoring issues",qoaP-XZekkKlvkEC_KCGbpZ8F98
+aks-infyservice-42809677-vmss000005,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,17,"reporting, 17 monitoring issues",XMIv883nGpbJ9D4Rn9IKG8ICEoM
+ISVAK8CL1P17.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",DBys_hcleVt53yzqvo0d5ChK4j8
+isvaoc1p06.isaoc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,UxWjATr5FRSgkmstI6gNp6kAd8s
+isvaoc2p03.isaoc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,r6rSUuJaQghT7dYHLVTU5mQZNEI
+isvak8cl1p25.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",hxeP209aT1fh11wPC635MyTq1vc
+ISVBK8CL2T10.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",uvyZ1FkYPJtXnVuUp49nZmv7zk4
+isvrkidpp02.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",OiZT47qHaQTUrz5_BEqiLInpBhE
+ISVAK8CL3T12.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,8,"reporting, 8 monitoring issues",EQLuu2mVkJsGPWDYYDPfAQXxWWs
+aks-angularprod-71851792-vmss000001,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,21,"reporting, 21 monitoring issues",RlsJN45V3lNoyZlMcajtiVYMxPo
+ISVCLS2WP02.ad.infosys.com,2026.08.17.0625,1.2.53,N/A,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,10,"reporting, 10 monitoring issues",0BIQEdI2So_DVDgGgCvNMpjd9xA
+isvbk8cl3t18.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,9,"reporting, 9 monitoring issues",-0_ojTAsS6bo85d4vGwmxKIaqDE
+isvaoc2t07.isaoc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,vG6wajxMo0ckBBuq5oZR7qG_p7c
+AZCINICELSP07.infosys-cloud.com,2026.08.17.0625,1.2.40,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.27,Yes,5,"reporting, 5 monitoring issues",R1xYjMKMhI0VFkXD38ilVLQuiSE
+isboc2wp02.isboc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,1,"reporting, 1 monitoring issue",tBnpLfscxMVsI4xel5B0-zAl-4s
+ISVBK8CL2P14.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",D9tbusereWVbBBtDn8MbYdcyp_M
+ISVAK8CL2P20.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",0jXQaprclwktIWMYQVX1CcNR_nI
+ISVAK8CL1P01.ad.infosys.com.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",QtxhdcXuY-79H19O-795J4mrcAI
+gke-isgke-prod01-aiappsprod-f30f015c-y493.asia-south1-a.c.cs-isgcp100-epm-aisvc-prod.internal,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",zk3jUrmL-3jTV7exDN2tYnZpkGQ
+AZCINICELSP02.infosys-cloud.com,2026.08.17.0625,1.2.56,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,5,"reporting, 5 monitoring issues",GsLZEhoAPoeaLtCK8n1PhJUKMcw
+gke-isgke-test-1-aiappstst-17350944-3fb9.asia-south1-a.c.cs-isgcp100-epm-aisvc-test.internal,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,1,"reporting, 1 monitoring issue",H9-xJ7q0cFmyjwxxMSDXcRUoEws
+isboc1wt01.isboc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",0M2g9_pp3egTaqIG4wwtHh4ix2w
+AZSINICEEREGD03.infosys-cloud.com,2026.08.17.0625,1.2.47,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 11.0.28",Yes,5,"reporting, 5 monitoring issues",sd5-xSOKNYY9eXAaW2wLVRlhs50
+isvboc1p01.isboc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,GY4jxz0hAFJuADzoJLTTuSXYEAc
+isovehostdp003.isoveclsb6prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,G0457uq-ST_6_03sxBKPJ4J6mxk
+isvboc2p03.isboc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,qeLObIrfPin1VMuSsOrQBMBTGUE
+isboc2wp07.isboc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,6RK9i5YY_W1kjylBgqN7WdHa23Q
+ISVAK8CL3P13.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,17,"reporting, 17 monitoring issues",-1aaWGYqk07ZO8Cn5vf0sm0ABQM
+isboc2wp05.isboc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,GrJBwtX31z6CwUZbDb5Y25xWrqE
+isvboc2t05.isboc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,kQAcL94nyDO3-ZcusakeGcv_L-A
+ISVCONFZOOT01,2026.08.17.0625,1.2.27,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.18,Yes,2,"reporting, 2 monitoring issues",O_J4qhpSRDvaCI_l-Vmm8089Ldk
+isaoc2wp02.isaoc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,ZpCLd_zF7Pq_zkT2ygbOkM0P3Lk
+ISVAK8CL3P15.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,17,"reporting, 17 monitoring issues",IVec8bjsjbjIbU_P1K-az1wN27M
+isvrkidpp08,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",ztHAcefSPLeWk8dsmlo0-CJ0SmQ
+ISVBK8CL3T05.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,12,"reporting, 12 monitoring issues",RUdO1v5HYmG6gaq9Gj8irU8HjOU
+ISAZCIPELSP06.infosys-cloud.com,2026.08.17.0625,1.2.58,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.31,Yes,5,"reporting, 5 monitoring issues",dqck7UjwYoKCT7lxo1rJD9Pyphc
+ISVBK8CL3P08.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,18,"reporting, 18 monitoring issues",c2UfotvHZmHXhbHJO17o9IqOy1g
+ISAZCIPELSP07.infosys-cloud.com,2026.08.17.0625,1.2.40,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.27,Yes,5,"reporting, 5 monitoring issues",LPYHVz8p_f9knXB0cOQv_oS3wfc
+ISVBK8CL3P14.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,10,"reporting, 10 monitoring issues",4B5L5vRyTSDyNhsA-czao0T3G8o
+ISVAK8CL3T08.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",Ayj-Js3Mry6Qa9Ev7tOvXfrRomU
+aks-infyservice2-22682848-vmss00009Y,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,21,"reporting, 21 monitoring issues",DEWf1J5i8eiEuH9LPXFT2PRSxEw
+ISVBK8CL2P17.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",3cF453cbvh6gPay_PQEkQDrxMC8
+aks-bcmsdrmgmt-49710004-vmss00000E,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",h6HGbDFEzkoE00eH0B2_myCShNQ
+aks-edgeprod1-40831597-vmss00000A,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,4,"reporting, 4 monitoring issues",1zYAOoqI1z7SCf8SIMtDsXqaoiM
+isaoc1wp05.isaoc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,ZAm1sRbml6lSkOkmXAVMRfTRG9I
+aks-infyservice2-22682848-vmss00009K,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,18,"reporting, 18 monitoring issues",d149toloAkXFLSyboYskiKDjVW8
+gke-isgke-prod-aiservices-2-bbd521bd-rfxw.asia-south1-a.c.cs-isgcp100-epm-aisvc-prod.internal,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,13,"reporting, 13 monitoring issues",dSPx_FnNfi-aay9cc87ZG75A4l0
+isovehostdp001.isoveclsb6prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,2,"reporting, 2 monitoring issues",wAB25r0FqyzHMOxLB8DnqWefa_I
+ISVNGK8T108,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,4,"reporting, 4 monitoring issues",zMEdEt1XVjh4kKGM99HojGysXiM
+isboc1wp03.isboc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,MNxBh75P2I7AtGhUjDLstEmbn6s
+aks-infyservice1-40202327-vmss000004,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,18,"reporting, 18 monitoring issues",3PnUAcm-bAs1XSkSQNyFB43oQxA
+ISVBK8CL2T17.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",6o3DKstF3YcpFhKhJfRbWYlugTE
+ISVBK8CL1P08.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",lpMBsR39sk5-DIJZuRxhecWvR_Q
+ISVBK8CL2T03.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",cgecQQSwVgz2oPtQLAlFyyF1rYA
+isvboc1p04.isboc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,rNGJu2mEUVvvMOz9B7gwEmB9RWA
+ISVAK8CL3T01.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",s-oPgQpxs2DaZV4ylcv751G_s8o
+aks-infyservice1-40202327-vmss00000A,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,16,"reporting, 16 monitoring issues",WwPNbMOCJ1GLLySoIyYj0tECC7w
+ISVMONGDBP5.ad.infosys.com,2026.08.17.0625,1.2.25,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 1.8.0_362",Yes,2,"reporting, 2 monitoring issues",lM_IHFSa9TSGdq8WdYoaZ1HGk-w
+isvaoc1t01.isaoc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,z0rYJB_iKkHtEv0rgxexuhVIj4U
+ISVOSSELSCHP05,2026.08.17.0625,1.2.48,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.28,Yes,2,"reporting, 2 monitoring issues",S8JI23nTZ_xV6rG-vrwn1DdsGaw
+isovehostdp005.isoveclsb6prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,4QifpkOXK7PsRFasiOu8ki4NT9s
+ISVAK8CL3T07.6,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,4,"reporting, 4 monitoring issues",k3_b8o8TlJ-jvniIEtVZo2xNFK4
+isvbldangp04,2026.08.17.0625,1.2.34,package dynamic,Auto,APM,INFO,Eclipse OpenJ9 11.0.24,Yes,3,"reporting, 3 monitoring issues",k2fjBPMagqaY7m3x4wnld8IH-ns
+ISVAK8CL1P20.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",tIawUa4CZQ5rxTq5NjJipmZLdgU
+ISVAK8CL2T07.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",U0uZl5Ux89bhiWRnnVFhk5R0vKg
+ISVBK8CL1P06.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",dft9I7Woe6S6QYv4t1NzquRQV08
+ISVAK8CL2T15.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",zLBJ9GhM9cynmVLrGnWl3FXDF3M
+ISVBK8CL2P10.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,15,"reporting, 15 monitoring issues",SWan73fYFcVUSI2wEGwDhscVMjA
+isvboc1t03.isboc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,A7rHZcBGJdy-LUlzKOgrxc4kA8o
+ISVAK8CL3P07.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,25,"reporting, 25 monitoring issues",CfLiXLtvW5uaBdgCAk2MeqanUbc
+ISVNGK8T101,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,2,"reporting, 2 monitoring issues",XheSt7RtQWJ6a6Eq9Ev-fuwi_ro
+ISVCLDSSISP1,2026.08.17.0625,1.2.25,N/A,Auto,APM,INFO,"Azul Systems, Inc. 1.8.0_352",Yes,0,reporting,bO30bhwBJvh3f8ihcnQfC7Zu_Tw
+ISVAK8CL2T14,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",U-dKRf0M-Gfgq1pfc0CuO3KoBxE
+ISVBK8CL1T13.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",I7bE_fAwLJayXojHEYHWv9dJftc
+ISVNGK8P104.7,2026.08.17.0625,1.2.34,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.24",Yes,5,"reporting, 5 monitoring issues",Ex22cEcIxfvlnRFAfScshms6MN0
+isvaoc2t06.isaoc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,Xj3dKwfGxm3RoXsSvUyh63Wo7DM
+ISVAK8CL2P07.4,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,13,"reporting, 13 monitoring issues",r4AZJ84Wqe6mtq4o-gsr1o4V-bY
+ISVAK8CL2P19.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,8,"reporting, 8 monitoring issues",W3d29_7otBN-_SQ0rLTFPz32HgU
+AZCINIINSTAP01.infosys-cloud.com,2026.08.17.0625,1.2.50,package dynamic,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,3,"reporting, 3 monitoring issues",HKKqojVR_ZmScmPY9ml4mHtTRPQ
+isvaoc1p04.isaoc1prd.is-infosys.com,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,Oq6vtNbhz6_etZu4w6TnNFLu3YY
+isvboc2t01.isboc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,4lhVrXPJLXqHEIH8mpUItC46mFs
+ISVBK8CL1P18.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",TZ494y7sH_kRd-mU0vhU4-mtbL0
+aks-comstation01-89361951-vmss000001,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,9,"reporting, 9 monitoring issues",46GHKcEYCx4zzb1YG7dN7kIAyfQ
+aks-platform-14277729-vmss00000B,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,6,"reporting, 6 monitoring issues",niS5ZT36JObiqXXgkn1QOclmPbY
+aks-angularprod-71851792-vmss000000,2026.08.17.0625,1.2.50,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.30",Yes,19,"reporting, 19 monitoring issues",vJHf5DNKoG3RSRCjsGcpmHANuN8
+isvaoc1t07.isaoc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,Kd-3sDIU08MTUMeTbwLKTi0pZCY
+isboc2wp03.isboc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,nSNWtNyIBYyDZ6Kn9KTmhvu_rf4
+isvaoc1t06.isaoc1tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,0,reporting,ITCVVF5jyITjJWwnBeRxWHoYiv8
+ISVBK8CL1T14.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,7,"reporting, 7 monitoring issues",0MuJEtM8_ub9_n94b8E8XQZdgNo
+ISVBK8CL2P20.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,3,"reporting, 3 monitoring issues",jbu2OaGWBoq-XKDKEvLFuFc8zYk
+isvboc2p02.isboc2prd.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,RWXWXifWpG3lzw8bo_9CxPW-Ht0
+ISVAK8CL3P09.7,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,25,"reporting, 25 monitoring issues",mFLReXug41Izy26I2E6EeLk4dRE
+aks-infyservice-42809677-vmss000008,2026.08.17.0625,1.2.57,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.31",Yes,21,"reporting, 21 monitoring issues",ZaEXL8OYJNtpr6TIVRJjArRN7ss
+isaoc2wt01.isaoc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,14,"reporting, 14 monitoring issues",5egp8g3iRVRCQZTxKpOgI1MhV-U
+ISVAK8CL2P14.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,8,"reporting, 8 monitoring issues",tIkvaKfdQtF1B30JEDxMfJ-PV8w
+isvboc2t06.isboc2tst.is-infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,0,reporting,XpMt2EHrt727WszLDLlxA9gpY18
+aks-infyservice2-22682848-vmss00009H,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,18,"reporting, 18 monitoring issues",dqB2mIhvFmT23j-OnWrvLIiBm0s
+ISVBK8CL1P21.9,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,5,"reporting, 5 monitoring issues",erG0UgA1t2zJEwtoU3OdgxebFF4
+isvrkidpp01.ad.infosys.com,2026.08.17.0625,1.2.58,public_docker,Auto,APM,INFO,"Azul Systems, Inc. 11.0.32",Yes,2,"reporting, 2 monitoring issues",bVIrc20Jevq3JzwFfI00cnUu3lA
